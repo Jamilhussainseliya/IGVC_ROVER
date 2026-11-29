@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "mode": "camera",
+  "evidence_class": "PHYSICAL",
+  "motor_output": "DISABLED",
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "requested_fps": 30.0,
+  "actual_resolution": null,
+  "measured_delivery_fps": 0.0,
+  "frames": 0,
+  "mean_host_read_ms": null,
+  "exposure_to_receipt_latency_ms": null,
+  "timestamp_note": "Host receipt is not sensor exposure time; video also carries media PTS.",
+  "source_metadata": {
+    "backend": "msmf",
+    "device_model": null,
+    "evidence_class": "PHYSICAL"
+  },
+  "exit_reason": "DURATION_LIMIT",
+  "preview_requested": false,
+  "preview_window_created": false,
+  "resources_released": true,
+  "recordings": [],
+  "captures": [],
+  "last_recording_frames": 0,
+  "events": [
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Camera worker deadline exceeded",
+      "elapsed_s": 1.8999999156221747e-06
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.591935600000397
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.612511700000141
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.632936099999824
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.65347920000022
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.673985000000357
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.694694400000117
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.7151763000001665
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.735948200000166
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.756299499999841
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.776933199999803
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.797722199999953
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.817878500000006
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.838212100000419
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.858602899999823
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.8792279999997845
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.89971130000049
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.920225500000015
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.941124699999818
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.96154260000003
+    },
+    {
+      "event": "source_status",
+      "status": "RECONNECTING",
+      "reason": "Waiting for reconnect interval",
+      "elapsed_s": 5.982025299999805
+    }
+  ],
+  "errors": [],
+  "status": "FAIL"
+}

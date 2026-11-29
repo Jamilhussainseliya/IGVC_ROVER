@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "timezone": "Asia/Calcutta",
+  "baseline_commit": "c036e91a68b57b34471ef199940dcb4b49f2e6ae",
+  "baseline_worktree": "CLEAN",
+  "windows_python": {
+    "version": "3.14.7",
+    "executable": "E:\\IGVC_ROVER\\.venv-win\\Scripts\\python.exe",
+    "base_prefix": "C:\\Users\\DELL\\AppData\\Local\\Python\\pythoncore-3.14-64",
+    "prefix": "E:\\IGVC_ROVER\\.venv-win",
+    "isolated": true,
+    "user_site_enabled": false,
+    "python_312_installed": false,
+    "packages": {
+      "opencv-python": {
+        "version": "5.1.0.95",
+        "requires_python": ">=3.6"
+      },
+      "numpy": {
+        "version": "2.5.5",
+        "requires_python": ">=3.12"
+      },
+      "PyYAML": {
+        "version": "6.0.4",
+        "requires_python": ">=3.10"
+      },
+      "pytest": {
+        "version": "9.2.0",
+        "requires_python": ">=3.10"
+      },
+      "colorama": {
+        "version": "0.4.6",
+        "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7"
+      },
+      "iniconfig": {
+        "version": "2.3.1",
+        "requires_python": ">=3.10"
+      },
+      "packaging": {
+        "version": "26.4",
+        "requires_python": ">=3.10"
+      },
+      "pluggy": {
+        "version": "1.7.0",
+        "requires_python": ">=3.10"
+      },
+      "pygments": {
+        "version": "2.21.0",
+        "requires_python": ">=3.9"
+      }
+    },
+    "pip_check": "PASS",
+    "global_package_versions_after": {
+      "opencv-python": "5.0.0.93",
+      "numpy": "2.5.2",
+      "PyYAML": "6.0.3"
+    },
+    "global_package_versions_unchanged": true
+  },
+  "track_a": {
+    "status": "BLOCKED",
+    "installation": "DEFERRED_BY_USER",
+    "wsl_version": "3.0.5.0",
+    "kernel": "6.18.58.1-1",
+    "distribution": "Ubuntu",
+    "wsl_distribution_version": 2,
+    "release": "Ubuntu 26.04.1 LTS",
+    "architecture": "x86_64",
+    "python": "3.14.4",
+    "tools_found": {
+      "git": "/usr/bin/git"
+    },
+    "tools_not_on_path": [
+      "cmake",
+      "ninja",
+      "gcc",
+      "g++",
+      "colcon",
+      "ros2",
+      "gz"
+    ],
+    "opt_ros_exists": false,
+    "target": "Ubuntu 24.04 LTS / ROS 2 Jazzy / Gazebo Harmonic",
+    "proposed_not_executed_command": "wsl --install --distribution Ubuntu-24.04 --no-launch",
+    "distribution_changed": false
+  },
+  "camera_scope": "CAMERA_ONLY",
+  "motor_output": "DISABLED",
+  "physical_logitech_verification": "BLOCKED",
+  "linux_v4l2_and_ros_tests": "NOT RUN"
+}

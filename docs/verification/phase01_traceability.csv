@@ -1,0 +1,16 @@
+criterion,requirement_ids,catalog_test_ids,status,evidence_summary
+P01-C01,ENG-018,TB01-001,PASS,Isolated Windows Python 3.14.7; binary wheels/imports/pip check; no system-site inheritance
+P01-C02,ENG-002;ENG-016,TB01-001,PASS,Portable imports without ROS/serial or implicit device access
+P01-C03,ENG-012,TB01-001,PASS,49 automated mock/local-video cases; phase01_pytest.xml
+P01-C04,ENG-003;ENG-004,TB01-001,PASS,60-frame deterministic mock pipeline with capture/recording
+P01-C05,ENG-004,TB01-001,PASS,60-frame recorded-video replay to EOF and cleanup
+P01-C06,ENG-004,TB01-002,PASS,Available source 0/DirectShow live UI and Q/S/R/P/H behavior
+P01-C06L,ENG-004,TB01-002,BLOCKED,No Logitech identity found; available webcam is not claimed to be Logitech
+P01-C07,ENG-004;ENG-016,TB01-002,PASS,640x480; 30.0175 FPS headless and 29.9261 FPS final live GUI; exposure latency unknown
+P01-C08,ENG-004;ENG-013,TB01-001;TB01-002,PASS,Seven media artifacts decode; all video/sidecar frame counts match
+P01-C09,ENG-004,TB01-001;TB01-002,PASS,"Source/writer/window cleanup, EOF/fault/quit; subsequent camera reopen successful"
+P01-C10,ENG-008;PROC-006,T00-006,PASS,No actuator interfaces/commands; config rejects enabled motor output
+P01-C11,ENG-001;PROC-001,T01-001,PASS,Actual WSL/Linux/ROS status documented
+P01-C11R,ENG-001,T01-001;T01-002,BLOCKED,Target Linux/ROS not installed; user deferred installation; ROS communication/mock packages NOT RUN
+P01-C12,PROC-005;PROC-008,T00-006,PASS,Known failures/blockers reported; stop before Phase 02
+P01-C13,ENG-004,TB01-002,FAIL,MSMF camera open deadline exceeded on two physical trials; DirectShow works

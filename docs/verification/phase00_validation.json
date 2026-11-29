@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "as_of_client_date": "2026-11-26",
+  "client_timezone": "Asia/Calcutta",
+  "evidence_class": "DOCUMENT",
+  "result": "PASS",
+  "checks": [
+    {
+      "test_id": "T00-001",
+      "name": "Scaffold and non-operational reservations",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test_id": "T00-002",
+      "name": "Requirements and test traceability",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test_id": "T00-002",
+      "name": "Decision register and hardware unknowns",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test_id": "T00-003",
+      "name": "YAML templates and safety invariants",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test_id": "T00-004",
+      "name": "Local links, phase gates and tool syntax",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test_id": "T00-003",
+      "name": "In-memory negative configuration probes",
+      "status": "PASS",
+      "errors": [],
+      "probes": [
+        {
+          "name": "reject enabled actuation_allowed",
+          "status": "PASS"
+        },
+        {
+          "name": "reject enabled connect_devices",
+          "status": "PASS"
+        },
+        {
+          "name": "reject enabled launchable",
+          "status": "PASS"
+        },
+        {
+          "name": "reject enabled operational",
+          "status": "PASS"
+        },
+        {
+          "name": "reject disabled watchdog",
+          "status": "PASS"
+        },
+        {
+          "name": "reject finalized physical timeout",
+          "status": "PASS"
+        },
+        {
+          "name": "reject boolean schema version",
+          "status": "PASS"
+        },
+        {
+          "name": "reject replay actuator coupling",
+          "status": "PASS"
+        },
+        {
+          "name": "reject unearned physical verification",
+          "status": "PASS"
+        },
+        {
+          "name": "reject unverified pin assignment",
+          "status": "PASS"
+        },
+        {
+          "name": "reject incorrect simulated clock",
+          "status": "PASS"
+        },
+        {
+          "name": "reject duplicate YAML keys",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "requirements": 43,
+    "test_definitions": 44,
+    "decision_records": 27,
+    "open_decisions": 23,
+    "ros_reservations": 15,
+    "vision_reservations": 10,
+    "configuration_templates": 5,
+    "negative_probes": 12,
+    "source_files_hashed": 72
+  },
+  "external_review_required": [
+    "T00-005 Git outcome",
+    "T00-006 scope/provenance and stop review"
+  ],
+  "runtime_and_physical_tests": "NOT RUN",
+  "source_sha256": {
+    ".gitignore": "41525431f29b39ac2b25421920545b3b2fc46f25fdf67e85d61d7ce4cbeee2e8",
+    "AGENTS.md": "f9c06cf7b64927f94bffd2d63733c2659782c63563fa2a5ae0ac01201a764ddf",
+    "ARCHITECTURE.md": "e188d132d600bbdb8ae206a48951300eb0dad3593cf930547ffe83405a7e69ea",
+    "DEVELOPMENT_LOG.md": "303c8d3b541e5df9e7f04f5126c39d9b32bb0fbedc0cc5d64085bc51e3e3d883",
+    "HARDWARE.md": "db1ef52af4885ccaee8563e1552286f8bca4ae6df7e6f1574d5002acb641b78d",
+    "PLANS.md": "41c4426dbeaf7d427c0e76ac77e7e95e7099511a941d4414e521c8b8e198b781",
+    "README.md": "755f1863523f1aa31120975feddcd9788d667043d5a4c977aa8cd9a6904bd992",
+    "REQUIREMENTS.md": "90b0afa00faffa8d9cfc9a824891358825ed6dd3ed5df61c66994a40f93384c4",
+    "TEST_PLAN.md": "b76f5c4ead39472b92c8f5e41233136611f0808f25064dbe220e4302f1005180",
+    "config/README.md": "8268d5fa401f2732c2d421f57a77b9b1218eae5be9c2d5623e5a157ed97e386b",
+    "config/common.yaml": "465893baf6f33d1f0731f5d85d1cfd14cc7703bc9fa6237768a2bd7aac07c421",
+    "config/profiles/hardware.yaml": "e25bfd561fe64ca6362d64b9b370a59c82e903061cb911f006a5e9caa0db624a",
+    "config/profiles/mock.yaml": "774ff0d8a8d77ff867e0d88442f1d804c515716884f9efb553c9d4fd289a3dcd",
+    "config/profiles/replay.yaml": "a293a3473d2449db0d0768067406179119ceac348fa5b33d1339426b4cc382f9",
+    "config/profiles/sim.yaml": "33994298f9aa0afac8687020ac76d972d7cfb63f25d9bb5ac3ebd7d0bc79bcd0",
+    "data/README.md": "7c469565c53c0fdb00467ccfbbe59f8a3336c51e58353eabae4aa6f6742f3d0c",
+    "data/calibration/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/maps/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/models/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/recordings/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/runs/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/competition/README.md": "b629373bacaa7a4edc96ffd0a6adaafadaf36e06cb9e11b9fcf8fcf2f9408e84",
+    "docs/decisions/README.md": "efc5a046fa6c1232019ef1d4b55746abcd0568cce3f296f568700880367a1cfe",
+    "docs/decisions/register.yaml": "1653b0a5047a88e35de27e9aded394be74b0e38da95835203b9be0b4cd76741c",
+    "docs/interfaces/README.md": "cb3f18b4d4c10819e712ca1f71c1229ae64919a4943ee40a452c7920d550ee31",
+    "docs/interfaces/configuration.md": "30e7c8157869383834b5db63e3d2d88e02e25248e54fa57d5305bc3b89f57991",
+    "docs/interfaces/controller_protocol.md": "45490251e66b519addf7aaef78fa46fdb14e48f81393fd7a0cb547a19ddf0c0f",
+    "docs/interfaces/perception_contracts.md": "854b2dd7f874e8318a4d25e1bcae69870dea7f3c64c97ab6e0bf84f1a35c9c14",
+    "docs/interfaces/ros_contracts.md": "d21132cec044adc2ab8b6c9c8d604a16365aabd823ac25eb6b5a7064de967b06",
+    "docs/interfaces/sensors.md": "641e27b54d0f96f3ab63a1b46ee44b66df430817764fd46be68063a6bd9889de",
+    "docs/verification/README.md": "2a65fe173adcb886df26f1d63f8a91ec20c9eb2dab7f6d66840afdbdfbdc5c59",
+    "docs/verification/environment_2026-11-26.md": "056a7b5b55ab0dcc9bde13f8497db2efbabd5c69ff90e206fc534d1345e24b6f",
+    "docs/verification/requirements_to_tests.csv": "fd849d17a5129a729c5d682e8f9398bb1d226ac9e02a0bd8e01ce76670747501",
+    "docs/verification/test_catalog.yaml": "7c30504b26c7b01d6ab8b4c34c32f88ce344ee7d59dbcf9a54bb1425c14645bf",
+    "firmware/README.md": "97f701fdecba2057e978a45af20597d329015dba6ed493a4ce4a856aeae2f5a8",
+    "perception_core/README.md": "a9e08bd95fcbec30b223375cf78d60aefba25b004ec9d65e07adf2c1e301f318",
+    "perception_core/acquisition/README.md": "dee22c42a2fd7cbfd40501a9a302a913543ca2b03faa3f77aa6439f3ab17d76b",
+    "perception_core/calibration/README.md": "ede5486e8b9b53057897fa3ff729ba46db014848a9b90375e1370bc43739fe87",
+    "perception_core/contracts/README.md": "a90379dc860095e09a0335cc7cdd03c7a254e2e8520324c53fb229f3e61ff128",
+    "perception_core/dynamic_obstacles/README.md": "9d6b7a31de1fe3956c1929e7c34b8f3bed9a7f5c412c5ae33824c216bd496ebc",
+    "perception_core/fiducials/README.md": "fc5a4fe69c37533cd345767411a6299073cacf02c2c7e1a53a4b4db90f929aba",
+    "perception_core/objects/README.md": "ed6236b5b3daec05e0dae67753ce925510d67e8e94e5f0d8341fc46d2dad81bf",
+    "perception_core/parking/README.md": "49241794d315ba5c4dd43cc46effdbabcacb8340cfb41a3159b01301b797798c",
+    "perception_core/preprocessing/README.md": "14c113fc26955772ce1fc02f9d6ddc6db5792af083f543926527556488c01c9d",
+    "perception_core/traffic/README.md": "235bf6f1ba54ff807265b32cc20237197b973c00e97afb9a88b0fab8f5db3936",
+    "perception_core/traversability/README.md": "62bfdf6063ab9c28f4b73bf726b144f215388e9f361c48b2acaa605bdca78246",
+    "ros2_ws/src/README.md": "425b52fcf0f91460a58ea1b287421b140044c51b6973603416ecfbb650c4d421",
+    "ros2_ws/src/aegis_bringup/README.md": "c775245b13a4bcd60d3d883d95ca25c96486f50c334a3bccdf5e2f9d1bf1aa49",
+    "ros2_ws/src/aegis_control/README.md": "8013b9acd293b047a49418113aa26ab49317319483483cf1f97ebf3e34c5d4a4",
+    "ros2_ws/src/aegis_description/README.md": "609243aff3aa500943e930d28985676e3cd05959cf94d9d9797db7218e539380",
+    "ros2_ws/src/aegis_diagnostics/README.md": "41830b53c0776a950d433527de228873ec64a9bec8bcfb533572c3c7b3d53344",
+    "ros2_ws/src/aegis_hardware/README.md": "1af4af32b874678fae922026ee4ac7f91fcba9def342ae93701643fc8e64f6f6",
+    "ros2_ws/src/aegis_interfaces/README.md": "d69e9d1d7c11d0f48458bbf01280a7f4c7e597cb270eb123ddf4c822fc9ef1b5",
+    "ros2_ws/src/aegis_localization/README.md": "ace24977db3d33ac3cf5c6f36a0bf75228c7e224f0990c329b17f5b53872bc6a",
+    "ros2_ws/src/aegis_manipulation/README.md": "8f8b9486f4aa7bf6cd05ca885daed495c55760b17f2e356b7cc68aa17497e69a",
+    "ros2_ws/src/aegis_mission/README.md": "0e532f902586a304b0534ffcaa629dcc833eaefffbd6475f4035423f5d737cf8",
+    "ros2_ws/src/aegis_navigation/README.md": "04a40363e8048edadef769add05a2219c950c4697f29183e50442ace8875b8b5",
+    "ros2_ws/src/aegis_perception/README.md": "e36932fd77c630b187f1587b9b31ea995c5fbbf7d615850434aee77db5a785eb",
+    "ros2_ws/src/aegis_safety/README.md": "a1a5d2a5f6e8a4f866186d6cad0cd81ab9bc15a9b92bae701c8331ba0291fa4c",
+    "ros2_ws/src/aegis_sensors/README.md": "cdcb0e9598cb468cf6493103f2f7e6019a2fb5bb96442fb39a26589da03313da",
+    "ros2_ws/src/aegis_simulation/README.md": "4a6389fe6b07d7746abcb3a31b35f9022c35e92d6a05144522df4f5176f438d9",
+    "ros2_ws/src/aegis_test_support/README.md": "722c80ffda7a52fa43f9551e0ecf820250fc96ccf548540a8f71719ca98cc689",
+    "simulation/README.md": "d4d7707548f7517896432c7b8595df08a7c7d3d2d1ab705ff96c8638a278af93",
+    "simulation/scenarios/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "simulation/worlds/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/README.md": "5192575098d3b6bb3b5a71a7c5fdf2c3331a36db3cdc50461ce5d4d89757d512",
+    "tests/acceptance/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/fixtures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/integration/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/unit/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tools/README.md": "5a30419368a97c605a6692514c803263367dc472af690a64350db20322e0a760",
+    "tools/validate_phase00.py": "b94bd52bdbe7361c05fb6bc7d16f9f52a01d14b6966caf3817e8e0724b0d0b8c"
+  }
+}

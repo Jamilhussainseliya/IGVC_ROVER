@@ -1,0 +1,53 @@
+{
+  "backends_available": [
+    "auto",
+    "dshow",
+    "msmf"
+  ],
+  "cameras": [
+    {
+      "source": 0,
+      "available": true,
+      "actual_resolution": [
+        640,
+        480
+      ],
+      "backend": "DSHOW",
+      "reported_width": 640.0,
+      "reported_height": 480.0,
+      "reported_fps": 30.00003000003,
+      "property_set_accepted": {
+        "width": true,
+        "height": true,
+        "fps": true
+      },
+      "device_model": null
+    },
+    {
+      "source": 1,
+      "available": false,
+      "reason": "RuntimeError: Camera could not be opened"
+    },
+    {
+      "source": 2,
+      "available": false,
+      "reason": "RuntimeError: Camera could not be opened"
+    },
+    {
+      "source": 3,
+      "available": false,
+      "reason": "RuntimeError: Camera could not be opened"
+    }
+  ],
+  "os_inventory": {
+    "devices": [
+      {
+        "FriendlyName": "Integrated Webcam",
+        "InstanceId": "USB\\VID_1BCF&PID_28C0&MI_00\\6&CDF9E6C&0&0000",
+        "Status": "OK"
+      }
+    ],
+    "index_name_mapping_verified": false
+  },
+  "note": "OS names are not assumed mapped to OpenCV indices; device model requires verification."
+}

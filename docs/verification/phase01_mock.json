@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "mode": "mock",
+  "evidence_class": "MOCK",
+  "motor_output": "DISABLED",
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "requested_fps": 30.0,
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "measured_delivery_fps": 29.616255649928227,
+  "frames": 60,
+  "mean_host_read_ms": 3.1861450000000002,
+  "exposure_to_receipt_latency_ms": null,
+  "timestamp_note": "Host receipt is not sensor exposure time; video also carries media PTS.",
+  "source_metadata": {
+    "backend": "MOCK",
+    "device_model": null,
+    "reported_width": 640,
+    "reported_height": 480,
+    "reported_fps": 30.0,
+    "evidence_class": "MOCK"
+  },
+  "exit_reason": "FRAME_LIMIT",
+  "preview_requested": false,
+  "preview_window_created": false,
+  "resources_released": true,
+  "recordings": [
+    "E:\\IGVC_ROVER\\data\\recordings\\mock_20261126T094338_098338Z_a0bd36a8.avi"
+  ],
+  "captures": [
+    "E:\\IGVC_ROVER\\data\\captures\\mock_20261126T094338_107818Z_54139c2b.png"
+  ],
+  "last_recording_frames": 60,
+  "events": [
+    {
+      "event": "source_status",
+      "status": "CONNECTED",
+      "reason": "",
+      "elapsed_s": 1.3999997463542968e-06
+    },
+    {
+      "event": "recording_started",
+      "path": "E:\\IGVC_ROVER\\data\\recordings\\mock_20261126T094338_098338Z_a0bd36a8.avi"
+    },
+    {
+      "event": "capture_saved",
+      "path": "E:\\IGVC_ROVER\\data\\captures\\mock_20261126T094338_107818Z_54139c2b.png"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

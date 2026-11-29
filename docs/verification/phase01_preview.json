@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "mode": "camera",
+  "evidence_class": "PHYSICAL",
+  "motor_output": "DISABLED",
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "requested_fps": 30.0,
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "measured_delivery_fps": 29.874626577888844,
+  "frames": 3519,
+  "mean_host_read_ms": 24.030058113100313,
+  "exposure_to_receipt_latency_ms": null,
+  "timestamp_note": "Host receipt is not sensor exposure time; video also carries media PTS.",
+  "source_metadata": {
+    "backend": "DSHOW",
+    "device_model": null,
+    "evidence_class": "PHYSICAL",
+    "reported_width": 640.0,
+    "reported_height": 480.0,
+    "reported_fps": 30.00003000003,
+    "property_set_accepted": {
+      "width": true,
+      "height": true,
+      "fps": true
+    }
+  },
+  "exit_reason": "DURATION_LIMIT",
+  "preview_requested": true,
+  "preview_window_created": true,
+  "resources_released": true,
+  "recordings": [
+    "E:\\IGVC_ROVER\\data\\recordings\\camera_20261126T094535_344197Z_f8c0d790.avi",
+    "E:\\IGVC_ROVER\\data\\recordings\\camera_20261126T094556_419580Z_a0e67c1b.avi"
+  ],
+  "captures": [
+    "E:\\IGVC_ROVER\\data\\captures\\camera_20261126T094614_022154Z_97cc000f.png"
+  ],
+  "last_recording_frames": 996,
+  "events": [
+    {
+      "event": "source_status",
+      "status": "CONNECTED",
+      "reason": "",
+      "elapsed_s": 0.13600969999970403
+    },
+    {
+      "event": "recording_started",
+      "path": "E:\\IGVC_ROVER\\data\\recordings\\camera_20261126T094535_344197Z_f8c0d790.avi"
+    },
+    {
+      "event": "recording_stopped"
+    },
+    {
+      "event": "recording_started",
+      "path": "E:\\IGVC_ROVER\\data\\recordings\\camera_20261126T094556_419580Z_a0e67c1b.avi"
+    },
+    {
+      "event": "preview_pause",
+      "paused": true
+    },
+    {
+      "event": "capture_saved",
+      "path": "E:\\IGVC_ROVER\\data\\captures\\camera_20261126T094614_022154Z_97cc000f.png"
+    },
+    {
+      "event": "recording_stopped"
+    },
+    {
+      "event": "preview_pause",
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

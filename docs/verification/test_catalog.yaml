@@ -1,0 +1,266 @@
+schema_version: 1
+definitions_only: true
+execution_policy: Definitions are planned tests; actual results appear in dated reports.
+  No runtime or physical tests executed in Phase 00.
+tests:
+- id: T00-001
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Audit files, directories and reservations
+  acceptance: All required root files, 15 ROS and 10 vision reservations exist; no
+    operational package metadata.
+- id: T00-002
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Audit requirement/test/decision references
+  acceptance: Exactly defined IDs; every requirement mapped; no undefined/orphan tests;
+    required hardware decisions OPEN.
+- id: T00-003
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Validate YAML and negative probes
+  acceptance: All templates structurally valid/disabled; duplicate keys and unsafe
+    or finalized physical data rejected.
+- id: T00-004
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Check links, phase/track consistency and tool syntax
+  acceptance: Local links and decision references resolve; both tracks/gates explicit;
+    validator parses.
+- id: T00-005
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Inspect Git initialization, identity and commit
+  acceptance: Repository exists; commit only if existing identity is usable; otherwise
+    explicit BLOCKED outcome.
+- id: T00-006
+  phase: '00'
+  evidence_class: DOCUMENT
+  procedure: Review authorized scope and evidence provenance
+  acceptance: No prohibited action or pre-existing replacement; no physical claims;
+    report then stop before Phase 01.
+- id: T01-001
+  phase: '01'
+  evidence_class: MOCK
+  procedure: Build clean Ubuntu/Jazzy foundation
+  acceptance: Clean colcon build and ROS discovery/import checks pass; versions recorded.
+- id: T01-002
+  phase: '01'
+  evidence_class: MOCK
+  procedure: Exercise minimal mock package foundation
+  acceptance: Meaningful unit/integration checks pass; no physical device discovery/opening.
+- id: T02-001
+  phase: '02'
+  evidence_class: MOCK
+  procedure: Inject protocol/transport faults using fake clocks
+  acceptance: Bad/duplicate/reordered/expired packets and reboot rejected; bounded
+    parser/queues.
+- id: T02-002
+  phase: '02'
+  evidence_class: MOCK
+  procedure: Inject safety/process/time faults
+  acceptance: Command/permit loss, supervisor/gateway failure, stale sensors and unknown
+    stop inhibit within frozen deadlines; no silent rearm.
+- id: T02-003
+  phase: '02'
+  evidence_class: MOCK
+  procedure: Test arbitration, cancellation and backend isolation
+  acceptance: Single final gate, no replay actuation, original intent expiry retained
+    and bounded cancellation.
+- id: T03-001
+  phase: '03'
+  evidence_class: REPLAY
+  procedure: Check recorded sensor semantics
+  acceptance: Frames/time/units/covariance/calibration valid; invalid/stale sensor
+    input explicit.
+- id: T03-002
+  phase: '03'
+  evidence_class: REPLAY
+  procedure: Evaluate estimator and TF authority
+  acceptance: Deterministic replay; one authority per edge; measured reference metrics
+    meet frozen limits; tilt retained.
+- id: T04-001
+  phase: '04'
+  evidence_class: SIMULATION
+  procedure: Run seeded robot/control/sensor baseline
+  acceptance: Reproducible interfaces/model behavior; no ground-truth input to autonomy;
+    approximations labeled.
+- id: T04-002
+  phase: '04'
+  evidence_class: SIMULATION
+  procedure: Exercise unknown-layout PoC scenarios
+  acceptance: Relative goals/online observations work without lines/prior map/known
+    obstacles; safety faults included.
+- id: T05-001
+  phase: '05'
+  evidence_class: PHYSICAL
+  procedure: Commission verified topology/encoders/geometry
+  acceptance: Approved procedure; per-wheel direction/count conversion, electrical/resource
+    evidence and mapping valid.
+- id: T05-002
+  phase: '05'
+  evidence_class: PHYSICAL
+  procedure: Verify electrical stop and watchdog
+  acceptance: Explicit authorization; independent emergency-stop and command/permit
+    expiry physically inhibit; release/reconnect do not rearm.
+- id: T05-003
+  phase: '05'
+  evidence_class: PHYSICAL
+  procedure: Verify Pi and sensor bench
+  acceptance: Actual device IDs/calibration/clock/rates/latency/health and hardware
+    compatibility recorded.
+- id: T06-001
+  phase: '06'
+  evidence_class: PHYSICAL
+  procedure: Run straight stop acceptance
+  acceptance: Proposed ten 5 m runs each <=0.10 m longitudinal/lateral and <=5 degrees;
+    freeze actual thresholds first.
+- id: T07-001
+  phase: '07'
+  evidence_class: PHYSICAL
+  procedure: Traverse and stop/hold on terrain
+  acceptance: Ten traversals per approved profile/payload; no rollover/contact/uncontrolled
+    rollback; tilt response verified.
+- id: T08-001
+  phase: 08
+  evidence_class: PHYSICAL
+  procedure: Avoid static obstacles, turn and recover
+  acceptance: Ten consecutive passes per scenario; clearance/no contact; bounded recovery/unreachable
+    handling.
+- id: T09-001
+  phase: 09
+  evidence_class: PHYSICAL
+  procedure: Integrate traffic recognition/response
+  acceptance: Agreed signs/signals and ambiguous cases produce correct behavior; stale/UNKNOWN
+    never grants unsafe proceed.
+- id: T09-002
+  phase: 09
+  evidence_class: PHYSICAL
+  procedure: Park and qualify complete PoC
+  acceptance: Ten parks at proposed <=0.10 m/5 degrees and verified clearance; demonstrate
+    all five PoC tasks.
+- id: T10-001
+  phase: '10'
+  evidence_class: PHYSICAL
+  procedure: Follow semantic routes
+  acceptance: Every approved cue chooses correct branch; unknown/conflicting cue yields
+    bounded safe wait.
+- id: T10-002
+  phase: '10'
+  evidence_class: PHYSICAL
+  procedure: Traverse constrained structures
+  acceptance: Verified tunnel/underpass clearance and bridge-edge protection; all
+    approved geometry scenarios pass.
+- id: T11-001
+  phase: '11'
+  evidence_class: PHYSICAL
+  procedure: Respond to dynamic crossing obstacles
+  acceptance: Stop before frozen boundary; stable wait and clear interval before resume;
+    persistent blockage times out.
+- id: T11-002
+  phase: '11'
+  evidence_class: PHYSICAL
+  procedure: Apply traffic-management rules
+  acceptance: All defined priority/conflict/deadlock cases meet frozen rules and bounded
+    waiting.
+- id: T12-001
+  phase: '12'
+  evidence_class: PHYSICAL
+  procedure: Grasp/carry/place with verification
+  acceptance: Ten approved cycles; independent confirmed grasp and retention; no servo-intent
+    substitution.
+- id: T12-002
+  phase: '12'
+  evidence_class: PHYSICAL
+  procedure: Precision park and return loaded/unloaded
+  acceptance: Ten cycles meet frozen pose/return limits and verified payload safety
+    envelope.
+- id: T13-001
+  phase: '13'
+  evidence_class: PHYSICAL
+  procedure: Qualify offline full missions
+  acceptance: Ten full missions; internet disconnected; no workstation dependency/contact/unintended
+    actuation.
+- id: T13-002
+  phase: '13'
+  evidence_class: PHYSICAL
+  procedure: Endurance and deployment reproducibility
+  acceptance: Cold boot/local assets and approved CPU/memory/thermal/storage/latency
+    limits pass.
+- id: T14-001
+  phase: '14'
+  evidence_class: SIMULATION
+  procedure: Compare optional learned policy with baseline
+  acceptance: After core qualification/approval; adversarial safety tests and no gate
+    bypass; preserve qualified baseline.
+- id: TB01-001
+  phase: B01
+  evidence_class: REPLAY
+  procedure: Check environment compatibility and recorded input
+  acceptance: Supported isolated interpreter/dependencies recorded; shared frame contract,
+    EOF/discontinuity/time tests pass.
+- id: TB01-002
+  phase: B01
+  evidence_class: PHYSICAL
+  procedure: Acquire Logitech live USB frames
+  acceptance: Explicit connection approval; actual model/formats/latency/disconnect
+    and source timestamp quality recorded.
+- id: TB02-001
+  phase: B02
+  evidence_class: REPLAY
+  procedure: Evaluate camera calibration
+  acceptance: Held-out reprojection threshold frozen/met; calibration/resolution/identity
+    mismatch rejected.
+- id: TB02-002
+  phase: B02
+  evidence_class: REPLAY
+  procedure: Check preprocessing coordinate preservation
+  acceptance: Original-image mappings, encodings and masks verified on fixtures; invalid
+    inputs handled.
+- id: TB03-001
+  phase: B03
+  evidence_class: REPLAY
+  procedure: Evaluate free-space/traversability
+  acceptance: Frozen held-out metrics pass; shadows/slopes/unknown regions covered;
+    no invented depth/edge safety.
+- id: TB04-001
+  phase: B04
+  evidence_class: REPLAY
+  procedure: Evaluate signs/signals
+  acceptance: Per-class held-out recall/false positives/latency limits frozen/met;
+    expiry and UNKNOWN tested.
+- id: TB05-001
+  phase: B05
+  evidence_class: REPLAY
+  procedure: Evaluate parking-zone observations
+  acceptance: Partial/absent markings and calibrated geometry validity meet frozen
+    metrics; missed bay safe failure.
+- id: TB06-001
+  phase: B06
+  evidence_class: REPLAY
+  procedure: Evaluate QR/AprilTag/symbol cues
+  acceptance: IDs/ambiguity/expiry pass; metric pose only with calibrated known geometry.
+- id: TB07-001
+  phase: B07
+  evidence_class: REPLAY
+  procedure: Evaluate object observations/localization
+  acceptance: Frozen held-out 2D and justified 3D metrics pass; unobservable metric
+    depth stays invalid.
+- id: TB08-001
+  phase: B08
+  evidence_class: REPLAY
+  procedure: Evaluate dynamic observations
+  acceptance: Motion/identity/uncertainty/latency metrics and camera ego-motion cases
+    pass.
+- id: TB09-001
+  phase: B09
+  evidence_class: MOCK
+  procedure: Compare core and ROS adapter outputs
+  acceptance: Same fixtures preserve source time/frame/calibration/validity/uncertainty
+    without algorithm rewrite; PoC slice independent of Finale.
+- id: TB09-002
+  phase: B09
+  evidence_class: PHYSICAL
+  procedure: Profile integrated vision on Pi offline
+  acceptance: Approved latency/CPU/memory/thermal limits measured; local assets only
+    and no runtime fetching.

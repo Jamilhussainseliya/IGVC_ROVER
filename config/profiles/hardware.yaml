@@ -1,0 +1,41 @@
+schema_version: 1
+kind: profile
+extends: ../common.yaml
+backend: hardware
+settings_status: documentation_only
+operational: false
+launchable: false
+connect_devices: false
+actuation_allowed: false
+use_sim_time: false
+hardware:
+  verified: false
+  declared_motor_count: 6
+  controller_revision: null
+  controller_channel_count: null
+  motor_topology: null
+  steering_mechanism: null
+  motor_rated_current_a: null
+  motor_stall_current_a: null
+  encoder_counts_per_wheel_revolution: null
+  encoder_max_count_rate_hz: null
+  wheel_radius_m: null
+  effective_track_width_m: null
+  robot_footprint_m: null
+  suspension_geometry: null
+  payload_kg: null
+  webcam_model: null
+  webcam_video_format: null
+  webcam_resolution: null
+  webcam_frame_rate_hz: null
+  lidar_driver_revision: null
+  lidar_serial_settings: null
+  imu_mounting_orientation: null
+  imu_calibration_id: null
+  ultrasonic_models_and_interfaces: null
+  estop_circuit_reference: null
+  incline_hold_method: null
+  edge_protection_method: null
+  gripper_calibration_id: null
+  grasp_verification_method: null
+  pin_assignments: null

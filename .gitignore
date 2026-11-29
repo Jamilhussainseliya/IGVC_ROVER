@@ -1,0 +1,56 @@
+# Local environments/caches
+.venv/
+.venv-win/
+.venv-linux/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+# ROS/CMake/firmware output
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.uf2
+*.elf
+*.hex
+*.bin
+# Machine/editor state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+config/local/
+# Generated assets: commit manifests and approved fixtures explicitly
+/data/recordings/*
+!/data/recordings/.gitkeep
+/data/captures/*
+!/data/captures/.gitkeep
+/data/calibration/*
+!/data/calibration/.gitkeep
+/data/maps/*
+!/data/maps/.gitkeep
+/data/models/*
+!/data/models/.gitkeep
+/data/runs/*
+!/data/runs/.gitkeep
+*.bag
+*.mcap
+*.db3
+*.pt
+*.pth
+*.onnx
+*.tflite
+# Reports under docs/verification are intentionally tracked

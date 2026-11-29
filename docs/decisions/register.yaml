@@ -1,0 +1,281 @@
+schema_version: 1
+as_of: '2026-11-26'
+source: User specification and Phase 00 approval
+status_meaning:
+  APPROVED_DESIGN: Design approved; no execution or physical verification implied
+  OPEN: Required evidence or decision unresolved
+decisions:
+- id: ADR-001
+  title: Approved software baseline
+  status: APPROVED_DESIGN
+  owner_track: A
+  blocking_gate: '01'
+  required_evidence: DOCUMENT
+  decision_or_question: Ubuntu 24.04 LTS, ROS 2 Jazzy, Gazebo Harmonic and Pi 5 retained;
+    local execution pending.
+  evidence_refs:
+  - User Phase 00 approval, 2026-11-26
+  physical_verified: false
+- id: ADR-002
+  title: Two coordinated development tracks
+  status: APPROVED_DESIGN
+  owner_track: A+B
+  blocking_gate: '00'
+  required_evidence: DOCUMENT
+  decision_or_question: Track A Linux robotics and Track B isolated portable Windows
+    vision; no B algorithms in Phase 00.
+  evidence_refs:
+  - User Phase 00 approval, 2026-11-26
+  physical_verified: false
+- id: ADR-003
+  title: Six motors versus four drive channels
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify board revision and choose additional drivers/controllers/topology
+    for six motors.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-004
+  title: Independent versus paired motors
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Decide only after control/electrical analysis; no paired or
+    parallel wiring assumed.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-005
+  title: Motor ratings and stall current
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Obtain actual motor documentation and safe measured/verified
+    current and thermal limits.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-006
+  title: Encoder resolution and capture
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify electrical interface, decoding/gear ratio, count rate
+    and MCU capture resources.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-007
+  title: Actual steering mechanism
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify skid steering or steerable wheels before final kinematics
+    and actuator layout.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-008
+  title: Logitech webcam model/formats
+  status: OPEN
+  owner_track: B
+  blocking_gate: B01
+  required_evidence: PHYSICAL
+  decision_or_question: Record exact device, formats/rates, capture latency, supported
+    backend and calibration.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-009
+  title: RPLIDAR C1 Jazzy compatibility
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Pin driver and prove Jazzy/arm64 build, then physical scan/time
+    validity.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-010
+  title: IMU mounting/calibration
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify breakout/interface, orientation/bias/covariance and
+    magnetic interference.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-011
+  title: Independent emergency-stop circuit
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Review electrical inhibit coverage, feedback, release/reset
+    and independent fault response.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-012
+  title: Incline stopping/holding
+  status: OPEN
+  owner_track: A
+  blocking_gate: '07'
+  required_evidence: PHYSICAL
+  decision_or_question: Determine verified brake/coast/hold and rollback/payload behavior;
+    power removal may roll.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-013
+  title: Bridge-edge sensing
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '10'
+  required_evidence: PHYSICAL
+  decision_or_question: Choose downward ToF/equivalent protection and verify coverage
+    and surface behavior.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-014
+  title: Gripper position and grasp verification
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '12'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify travel, feedback, retention and power-loss behavior;
+    servo intent is not grasp evidence.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-015
+  title: Footprint/suspension/payload
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Measure geometry, swept footprint, mass/clearance and loaded
+    stability.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-016
+  title: Linux development environment
+  status: OPEN
+  owner_track: A
+  blocking_gate: '01'
+  required_evidence: DOCUMENT
+  decision_or_question: Choose native Ubuntu/VM or verified WSL2; WSL inspection denied;
+    no OS installation authorized now.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-017
+  title: Python/dependency compatibility
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '01'
+  required_evidence: DOCUMENT
+  decision_or_question: Check Linux Python 3.12 ROS dependencies and isolated Windows
+    interpreter matrix; do not assume 3.14.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-018
+  title: Mission semantics without a prior map
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '06'
+  required_evidence: DOCUMENT
+  decision_or_question: Obtain goal/route/cue definitions; online map/relative goals;
+    no known obstacles assumed.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-019
+  title: Timeouts and stopping envelope
+  status: OPEN
+  owner_track: A
+  blocking_gate: '02'
+  required_evidence: PHYSICAL
+  decision_or_question: Freeze mock timing then derive physical limits from measured
+    worst-case stopping/holding.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-020
+  title: Vision data/algorithms/model selection
+  status: OPEN
+  owner_track: B
+  blocking_gate: B04
+  required_evidence: REPLAY
+  decision_or_question: Freeze held-out datasets, methods and assets; no model downloads
+    in Phase 00.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-021
+  title: Modular packages and portable vision
+  status: APPROVED_DESIGN
+  owner_track: A+B
+  blocking_gate: '00'
+  required_evidence: DOCUMENT
+  decision_or_question: Reserve 15 ROS package responsibilities; algorithms independent
+    of ROS.
+  evidence_refs:
+  - User Phase 00 approval, 2026-11-26
+  physical_verified: false
+- id: ADR-022
+  title: Frames/units/ownership
+  status: APPROVED_DESIGN
+  owner_track: A+B
+  blocking_gate: '00'
+  required_evidence: DOCUMENT
+  decision_or_question: Use REP 103/105, SI, single TF authority and explicit source-time
+    validity.
+  evidence_refs:
+  - User Phase 00 approval, 2026-11-26
+  physical_verified: false
+- id: ADR-023
+  title: MCU protocol/toolchain/resources
+  status: OPEN
+  owner_track: A
+  blocking_gate: '02'
+  required_evidence: DOCUMENT
+  decision_or_question: Verify RP2350 tooling/transport, resource allocation, framing
+    and bounded watchdog implementation.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-024
+  title: Competition geometry and acceptance thresholds
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '06'
+  required_evidence: DOCUMENT
+  decision_or_question: Obtain authoritative rules/dimensions or approved surrogate;
+    freeze all proposed thresholds before tests.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-025
+  title: Slope/slip localization model
+  status: OPEN
+  owner_track: A
+  blocking_gate: '03'
+  required_evidence: SIMULATION
+  decision_or_question: Choose tested estimator/covariance and 2D projection policy
+    preserving roll/pitch.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-026
+  title: Pi runtime/resource budgets
+  status: OPEN
+  owner_track: A+B
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify actual memory/storage/power/cooling and measured latency/thermal/offline
+    budgets.
+  evidence_refs: []
+  physical_verified: false
+- id: ADR-027
+  title: Ultrasonic acquisition/coverage
+  status: OPEN
+  owner_track: A
+  blocking_gate: '05'
+  required_evidence: PHYSICAL
+  decision_or_question: Verify model/count/electrics/rate/FOV, placement, crosstalk
+    and invalid-data handling.
+  evidence_refs: []
+  physical_verified: false

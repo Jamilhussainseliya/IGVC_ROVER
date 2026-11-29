@@ -1,0 +1,176 @@
+E:\IGVC_ROVER\ (source/documentation tree; generated media/cache contents omitted)
+|-- .git [metadata omitted]
+|-- .gitignore
+|-- .venv-win [local isolated environment; ignored contents omitted]
+|-- AGENTS.md
+|-- ARCHITECTURE.md
+|-- config/
+|   |-- common.yaml
+|   |-- profiles/
+|   |   |-- hardware.yaml
+|   |   |-- mock.yaml
+|   |   |-- replay.yaml
+|   |   `-- sim.yaml
+|   |-- README.md
+|   `-- vision.yaml
+|-- data/
+|   |-- calibration/
+|   |   `-- .gitkeep
+|   |-- captures/
+|   |   `-- .gitkeep
+|   |-- maps/
+|   |   `-- .gitkeep
+|   |-- models/
+|   |   `-- .gitkeep
+|   |-- README.md
+|   |-- recordings/
+|   |   `-- .gitkeep
+|   `-- runs/
+|       `-- .gitkeep
+|-- DEVELOPMENT_LOG.md
+|-- docs/
+|   |-- competition/
+|   |   `-- README.md
+|   |-- decisions/
+|   |   |-- phase01_updates.md
+|   |   |-- README.md
+|   |   `-- register.yaml
+|   |-- interfaces/
+|   |   |-- configuration.md
+|   |   |-- controller_protocol.md
+|   |   |-- perception_contracts.md
+|   |   |-- README.md
+|   |   |-- ros_contracts.md
+|   |   `-- sensors.md
+|   `-- verification/
+|       |-- environment_2026-11-26.md
+|       |-- phase00_report.md
+|       |-- phase00_validation.json
+|       |-- phase01_artifacts.json
+|       |-- phase01_camera_dshow.json
+|       |-- phase01_camera_inventory.json
+|       |-- phase01_camera_msmf.json
+|       |-- phase01_camera_msmf_recheck.json
+|       |-- phase01_environment.json
+|       |-- phase01_mock.json
+|       |-- phase01_mock_preview.json
+|       |-- phase01_preview.json
+|       |-- phase01_preview_final.json
+|       |-- phase01_pytest.xml
+|       |-- phase01_pytest_initial.xml
+|       |-- phase01_replay.json
+|       |-- phase01_report.md
+|       |-- phase01_scope_checks.json
+|       |-- phase01_traceability.csv
+|       |-- phase01_tree.txt
+|       |-- project_tree.txt
+|       |-- README.md
+|       |-- requirements_to_tests.csv
+|       `-- test_catalog.yaml
+|-- firmware/
+|   `-- README.md
+|-- HARDWARE.md
+|-- perception_core/
+|   |-- __init__.py
+|   |-- __main__.py
+|   |-- acquisition/
+|   |   |-- __init__.py
+|   |   |-- device.py
+|   |   |-- discovery.py
+|   |   |-- README.md
+|   |   `-- sources.py
+|   |-- app.py
+|   |-- calibration/
+|   |   `-- README.md
+|   |-- config.py
+|   |-- contracts/
+|   |   |-- __init__.py
+|   |   `-- README.md
+|   |-- debug.py
+|   |-- dynamic_obstacles/
+|   |   `-- README.md
+|   |-- fiducials/
+|   |   `-- README.md
+|   |-- metrics.py
+|   |-- objects/
+|   |   `-- README.md
+|   |-- parking/
+|   |   `-- README.md
+|   |-- preprocessing/
+|   |   `-- README.md
+|   |-- README.md
+|   |-- recording.py
+|   |-- session.py
+|   |-- traffic/
+|   |   `-- README.md
+|   `-- traversability/
+|       `-- README.md
+|-- PLANS.md
+|-- pyproject.toml
+|-- README.md
+|-- requirements/
+|   |-- vision.txt
+|   `-- windows-phase01.lock.txt
+|-- REQUIREMENTS.md
+|-- ros2_ws/
+|   `-- src/
+|       |-- aegis_bringup/
+|       |   `-- README.md
+|       |-- aegis_control/
+|       |   `-- README.md
+|       |-- aegis_description/
+|       |   `-- README.md
+|       |-- aegis_diagnostics/
+|       |   `-- README.md
+|       |-- aegis_hardware/
+|       |   `-- README.md
+|       |-- aegis_interfaces/
+|       |   `-- README.md
+|       |-- aegis_localization/
+|       |   `-- README.md
+|       |-- aegis_manipulation/
+|       |   `-- README.md
+|       |-- aegis_mission/
+|       |   `-- README.md
+|       |-- aegis_navigation/
+|       |   `-- README.md
+|       |-- aegis_perception/
+|       |   `-- README.md
+|       |-- aegis_safety/
+|       |   `-- README.md
+|       |-- aegis_sensors/
+|       |   `-- README.md
+|       |-- aegis_simulation/
+|       |   `-- README.md
+|       |-- aegis_test_support/
+|       |   `-- README.md
+|       `-- README.md
+|-- simulation/
+|   |-- README.md
+|   |-- scenarios/
+|   |   `-- .gitkeep
+|   `-- worlds/
+|       `-- .gitkeep
+|-- TEST_PLAN.md
+|-- tests/
+|   |-- acceptance/
+|   |   `-- .gitkeep
+|   |-- fixtures/
+|   |   `-- .gitkeep
+|   |-- integration/
+|   |   |-- .gitkeep
+|   |   `-- vision/
+|   |       `-- test_pipeline.py
+|   |-- README.md
+|   `-- unit/
+|       |-- .gitkeep
+|       `-- vision/
+|           |-- conftest.py
+|           |-- test_cli_discovery.py
+|           |-- test_contracts_config.py
+|           |-- test_recording_session.py
+|           `-- test_sources_metrics.py
+`-- tools/
+    |-- README.md
+    |-- validate_phase00.py
+    `-- verify_vision_artifacts.py

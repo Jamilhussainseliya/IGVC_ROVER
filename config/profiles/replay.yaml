@@ -1,0 +1,11 @@
+schema_version: 1
+kind: profile
+extends: ../common.yaml
+backend: replay
+settings_status: documentation_only
+operational: false
+launchable: false
+connect_devices: false
+actuation_allowed: false
+use_sim_time: true
+actuator_backend: disconnected

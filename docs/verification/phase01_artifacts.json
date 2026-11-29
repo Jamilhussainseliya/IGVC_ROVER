@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "verification": "LOCAL_ARTIFACT_DECODE",
+  "status": "PASS",
+  "reports": [
+    {
+      "run_report": "docs\\verification\\phase01_mock.json",
+      "artifacts": [
+        {
+          "kind": "image",
+          "path": "data\\captures\\mock_20261126T094338_107818Z_54139c2b.png",
+          "resolution": [
+            640,
+            480
+          ],
+          "evidence_class": "MOCK",
+          "sha256": "1a9dface93f407c39e58d2d1850cc290475d3cca42d6c3f4d44aa9f5b7aa21e3",
+          "status": "PASS"
+        },
+        {
+          "kind": "video",
+          "path": "data\\recordings\\mock_20261126T094338_098338Z_a0bd36a8.avi",
+          "decoded_frames": 60,
+          "sidecar_frames": 60,
+          "resolutions": [
+            [
+              640,
+              480
+            ]
+          ],
+          "encoded_fps": 30.0,
+          "evidence_classes": [
+            "MOCK"
+          ],
+          "sha256": "80279e9d955aba82ea55f65f5b0277b45e1b0d2adb66d9a4a87413d5c717ea88",
+          "resources_released": true,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "run_report": "docs\\verification\\phase01_camera_dshow.json",
+      "artifacts": [
+        {
+          "kind": "image",
+          "path": "data\\captures\\camera_20261126T094406_474121Z_ff5f68d7.png",
+          "resolution": [
+            640,
+            480
+          ],
+          "evidence_class": "PHYSICAL",
+          "sha256": "65b7917817b27abcf586191f2636921943d00000f35a509280699edc02342292",
+          "status": "PASS"
+        },
+        {
+          "kind": "video",
+          "path": "data\\recordings\\camera_20261126T094406_464838Z_091c64c9.avi",
+          "decoded_frames": 180,
+          "sidecar_frames": 180,
+          "resolutions": [
+            [
+              640,
+              480
+            ]
+          ],
+          "encoded_fps": 30.0,
+          "evidence_classes": [
+            "PHYSICAL"
+          ],
+          "sha256": "e1f40910b78a9ba0ae29fd6b76e6271726eaee1d5e8d38f56192c77966f74e56",
+          "resources_released": true,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "run_report": "docs\\verification\\phase01_preview.json",
+      "artifacts": [
+        {
+          "kind": "image",
+          "path": "data\\captures\\camera_20261126T094614_022154Z_97cc000f.png",
+          "resolution": [
+            640,
+            480
+          ],
+          "evidence_class": "PHYSICAL",
+          "sha256": "ee0aafa922cf46cdbd6e6cdccfa55f8f16714a981e536b0b7957425303dcd911",
+          "status": "PASS"
+        },
+        {
+          "kind": "video",
+          "path": "data\\recordings\\camera_20261126T094535_344197Z_f8c0d790.avi",
+          "decoded_frames": 24,
+          "sidecar_frames": 24,
+          "resolutions": [
+            [
+              640,
+              480
+            ]
+          ],
+          "encoded_fps": 30.0,
+          "evidence_classes": [
+            "PHYSICAL"
+          ],
+          "sha256": "23b840bca22762c540a87d89d6adddeb441421167993c8d31d3224f956d94f2d",
+          "resources_released": true,
+          "status": "PASS"
+        },
+        {
+          "kind": "video",
+          "path": "data\\recordings\\camera_20261126T094556_419580Z_a0e67c1b.avi",
+          "decoded_frames": 996,
+          "sidecar_frames": 996,
+          "resolutions": [
+            [
+              640,
+              480
+            ]
+          ],
+          "encoded_fps": 30.0,
+          "evidence_classes": [
+            "PHYSICAL"
+          ],
+          "sha256": "e5a3b59f590359d1dc91152e667632a8e8b0a3ef9e2f2643fd224c42c8dbc81b",
+          "resources_released": true,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    }
+  ]
+}

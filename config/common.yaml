@@ -1,0 +1,22 @@
+schema_version: 1
+kind: defaults
+project: AegisDrive
+phase: '00'
+operational: false
+launchable: false
+connect_devices: false
+actuation_allowed: false
+network_required: false
+safety:
+  supervisor_required: true
+  mcu_watchdog_required: true
+  independent_estop_required: true
+  require_explicit_arm: true
+  automatic_fault_rearm: false
+  original_intent_expiry_required: true
+  default_estop_state: UNKNOWN
+  command_timeout_s: null
+  permit_timeout_s: null
+  maximum_linear_speed_mps: null
+  maximum_angular_speed_radps: null
+  maximum_tilt_rad: null

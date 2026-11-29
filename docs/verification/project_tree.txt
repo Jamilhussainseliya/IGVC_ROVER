@@ -1,0 +1,128 @@
+E:\IGVC_ROVER\
+|-- .git/ [Git metadata; contents omitted]
+|-- .gitignore
+|-- AGENTS.md
+|-- ARCHITECTURE.md
+|-- config/
+|   |-- common.yaml
+|   |-- profiles/
+|   |   |-- hardware.yaml
+|   |   |-- mock.yaml
+|   |   |-- replay.yaml
+|   |   `-- sim.yaml
+|   `-- README.md
+|-- data/
+|   |-- calibration/
+|   |   `-- .gitkeep
+|   |-- maps/
+|   |   `-- .gitkeep
+|   |-- models/
+|   |   `-- .gitkeep
+|   |-- README.md
+|   |-- recordings/
+|   |   `-- .gitkeep
+|   `-- runs/
+|       `-- .gitkeep
+|-- DEVELOPMENT_LOG.md
+|-- docs/
+|   |-- competition/
+|   |   `-- README.md
+|   |-- decisions/
+|   |   |-- README.md
+|   |   `-- register.yaml
+|   |-- interfaces/
+|   |   |-- configuration.md
+|   |   |-- controller_protocol.md
+|   |   |-- perception_contracts.md
+|   |   |-- README.md
+|   |   |-- ros_contracts.md
+|   |   `-- sensors.md
+|   `-- verification/
+|       |-- environment_2026-11-26.md
+|       |-- phase00_report.md
+|       |-- phase00_validation.json
+|       |-- project_tree.txt
+|       |-- README.md
+|       |-- requirements_to_tests.csv
+|       `-- test_catalog.yaml
+|-- firmware/
+|   `-- README.md
+|-- HARDWARE.md
+|-- perception_core/
+|   |-- acquisition/
+|   |   `-- README.md
+|   |-- calibration/
+|   |   `-- README.md
+|   |-- contracts/
+|   |   `-- README.md
+|   |-- dynamic_obstacles/
+|   |   `-- README.md
+|   |-- fiducials/
+|   |   `-- README.md
+|   |-- objects/
+|   |   `-- README.md
+|   |-- parking/
+|   |   `-- README.md
+|   |-- preprocessing/
+|   |   `-- README.md
+|   |-- README.md
+|   |-- traffic/
+|   |   `-- README.md
+|   `-- traversability/
+|       `-- README.md
+|-- PLANS.md
+|-- README.md
+|-- REQUIREMENTS.md
+|-- ros2_ws/
+|   `-- src/
+|       |-- aegis_bringup/
+|       |   `-- README.md
+|       |-- aegis_control/
+|       |   `-- README.md
+|       |-- aegis_description/
+|       |   `-- README.md
+|       |-- aegis_diagnostics/
+|       |   `-- README.md
+|       |-- aegis_hardware/
+|       |   `-- README.md
+|       |-- aegis_interfaces/
+|       |   `-- README.md
+|       |-- aegis_localization/
+|       |   `-- README.md
+|       |-- aegis_manipulation/
+|       |   `-- README.md
+|       |-- aegis_mission/
+|       |   `-- README.md
+|       |-- aegis_navigation/
+|       |   `-- README.md
+|       |-- aegis_perception/
+|       |   `-- README.md
+|       |-- aegis_safety/
+|       |   `-- README.md
+|       |-- aegis_sensors/
+|       |   `-- README.md
+|       |-- aegis_simulation/
+|       |   `-- README.md
+|       |-- aegis_test_support/
+|       |   `-- README.md
+|       `-- README.md
+|-- simulation/
+|   |-- README.md
+|   |-- scenarios/
+|   |   `-- .gitkeep
+|   `-- worlds/
+|       `-- .gitkeep
+|-- TEST_PLAN.md
+|-- tests/
+|   |-- acceptance/
+|   |   `-- .gitkeep
+|   |-- fixtures/
+|   |   `-- .gitkeep
+|   |-- integration/
+|   |   `-- .gitkeep
+|   |-- README.md
+|   `-- unit/
+|       `-- .gitkeep
+`-- tools/
+    |-- README.md
+    `-- validate_phase00.py

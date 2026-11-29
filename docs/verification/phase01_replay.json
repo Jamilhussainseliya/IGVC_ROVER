@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "mode": "video",
+  "evidence_class": "REPLAY",
+  "motor_output": "DISABLED",
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "requested_fps": 30.0,
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "measured_delivery_fps": 30.106555263567326,
+  "frames": 60,
+  "mean_host_read_ms": 1.7868633333333332,
+  "exposure_to_receipt_latency_ms": null,
+  "timestamp_note": "Host receipt is not sensor exposure time; video also carries media PTS.",
+  "source_metadata": {
+    "backend": "VIDEO",
+    "evidence_class": "REPLAY",
+    "reported_width": 640.0,
+    "reported_height": 480.0,
+    "reported_fps": 30.0,
+    "declared_frame_count": 60.0
+  },
+  "exit_reason": "EOF",
+  "preview_requested": false,
+  "preview_window_created": false,
+  "resources_released": true,
+  "recordings": [],
+  "captures": [],
+  "last_recording_frames": 0,
+  "events": [
+    {
+      "event": "source_status",
+      "status": "CONNECTED",
+      "reason": "",
+      "elapsed_s": 2.200000380980782e-06
+    },
+    {
+      "event": "source_status",
+      "status": "EOF",
+      "reason": "",
+      "elapsed_s": 2.0451694000003044
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

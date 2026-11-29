@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "mode": "camera",
+  "evidence_class": "PHYSICAL",
+  "motor_output": "DISABLED",
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "requested_fps": 30.0,
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "measured_delivery_fps": 29.926079475431393,
+  "frames": 1243,
+  "mean_host_read_ms": 26.64113000804505,
+  "exposure_to_receipt_latency_ms": null,
+  "timestamp_note": "Host receipt is not sensor exposure time; video also carries media PTS.",
+  "source_metadata": {
+    "backend": "DSHOW",
+    "device_model": null,
+    "evidence_class": "PHYSICAL",
+    "reported_width": 640.0,
+    "reported_height": 480.0,
+    "reported_fps": 30.00003000003,
+    "property_set_accepted": {
+      "width": true,
+      "height": true,
+      "fps": true
+    }
+  },
+  "exit_reason": "QUIT",
+  "preview_requested": true,
+  "preview_window_created": true,
+  "window_title": "AEGISDRIVE \u2014 VISION SYSTEM v0.1",
+  "resources_released": true,
+  "recordings": [],
+  "captures": [],
+  "last_recording_frames": 0,
+  "events": [
+    {
+      "event": "source_status",
+      "status": "CONNECTED",
+      "reason": "",
+      "elapsed_s": 0.2615882000000056
+    },
+    {
+      "event": "quit_requested"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}
